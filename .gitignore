@@ -1,0 +1,4 @@
+Titanic-Dataset.csv
+titanicmodel.py
+__pycache__/
+*.pyc
